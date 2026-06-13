@@ -1,0 +1,9 @@
+- [x] Uninstall react-native-vision-camera, nitro-modules, and nitro-image
+- [x] Update package.json to remove vision-camera and nitro dependencies
+- [x] Rewrite DetectScreen.tsx using react-native-camera (RNCamera)
+- [x] Fix android/build.gradle for RN 0.85 compatibility (AGP 8.2.1, Kotlin 1.9.24)
+- [x] Fix gradle-wrapper.properties to use Gradle 8.3
+- [x] Remove AR Core references from AndroidManifest.xml
+- [x] Clean up native AR code (android/app/src/main/java/com/abdullahapp/ar)
+- [x] Verify dark theme consistency (#1a1a2e, #e94560)
+- [x] Ensure compatibility with Samsung Galaxy A07 (non-AR)

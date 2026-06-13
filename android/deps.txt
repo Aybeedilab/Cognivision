@@ -1,0 +1,19 @@
+Starting a Gradle Daemon, 4 busy Daemons could not be reused, use --status for details
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Timeout waiting to lock build logic queue. It is currently in use by another Gradle instance.
+Owner PID: 12304
+Our PID: 8624
+Owner Operation: 
+Our operation: 
+Lock file: C:\Users\92320\AbdullahApp\android\.gradle\noVersion\buildLogic.lock
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 9m

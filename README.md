@@ -1,4 +1,4 @@
-# AbdullahApp - Cognivision Hackathon Submission
+# Cognivision - Hackathon Submission
 
 A Computer Vision & AR mobile application built with React Native for the Cognivision Hackathon at DHA Suffa University.
 
